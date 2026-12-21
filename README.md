@@ -1,33 +1,15 @@
-# Hey, I'm Cristian 👋
+# Cristian Rengifo
 
-Senior Software Engineer & Software Architect based in Madrid.
+Senior Software Engineer & Tech Lead · Distributed systems and applied AI
 
-I build backend platforms, enterprise integrations, and AI-enabled engineering workflows. Most of my work lives around Java, Spring Boot, Node.js, APIs, messaging, data flows, and systems that need to survive real business complexity.
+I co-lead a team of six at MAPFRE. We build APIs and event-driven services that insurance teams use across products. Most of my backend work is in Java, Spring Boot and Kafka.
 
-[LinkedIn](https://www.linkedin.com/in/c-rengifo/) · [Website](https://rengifocris.com) · [Email](mailto:rengifocris@gmail.com)
+Lately I’ve been building tools that check pull requests against product requirements. In my own projects I’m exploring how to check that a refactor preserves the behaviour people rely on.
 
-## What I'm focused on 🔭
+## Selected work
 
-- Software architecture that stays close to implementation
-- Backend and integration-heavy platforms
-- Technical leadership and team enablement
-- AI-assisted engineering workflows with Codex, Copilot, MCP-style context, validation hooks, and spec-driven delivery
-- Maintainable systems where product, architecture, code, data, and operations fit together
+- [Migration Feature Factory](https://github.com/rengifocris/migration-feature-factory) — Python tools for planning a migration. The [sample login flow](https://github.com/rengifocris/migration-feature-factory/blob/main/examples/fake-login-migration/behavior-parity-plan.md) shows which behaviours I’d test before switching services.
+- [Portfolio API](https://github.com/rengifocris/portfolio) — A Spring Boot project with tests for the HTTP and persistence layers.
+- [In-memory cache](https://github.com/rengifocris/memcached) — An earlier Node.js project where I implemented part of the Memcached protocol over TCP.
 
-## Stack I use often 🛠️
-
-Java · Spring Boot · Node.js · TypeScript · React · Angular  
-Kafka · AWS SQS · Airflow · Oracle · PostgreSQL · MongoDB  
-Docker · Linux · Splunk · Grafana
-
-## How I like to work 🧭
-
-I like turning ambiguous requirements into clear technical direction, helping teams move with confidence, and building software that can be understood, operated, and evolved.
-
-Lately, I'm exploring how AI agents can improve real engineering workflows without skipping review, context, validation, or ownership.
-
-## A bit more
-
-- Colombian, based in Spain
-- Spanish native, English full professional, German A2 in progress
-- Interested in software architecture, developer productivity, distributed teams, and practical AI tooling for engineering
+[LinkedIn](https://www.linkedin.com/in/c-rengifo/) · [Email](mailto:rengifocris@gmail.com)
