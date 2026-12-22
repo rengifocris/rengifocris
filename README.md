@@ -2,7 +2,7 @@
 
 Senior Software Engineer & Tech Lead · Distributed systems and applied AI
 
-I co-lead a team of six at MAPFRE. We build APIs and event-driven services that insurance teams use across products. Most of my backend work is in Java, Spring Boot and Kafka.
+I lead a team of six at MAPFRE. We build APIs and event-driven services that insurance teams use across products. Most of my backend work is in Java, Spring Boot and Kafka.
 
 Lately I’ve been building tools that check pull requests against product requirements. In my own projects I’m exploring how to check that a refactor preserves the behaviour people rely on.
 
